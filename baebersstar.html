@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Barber's Star | Rabat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: #f5d27a;
+    }
+    header {
+      background: linear-gradient(135deg, #000, #1a1a1a);
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 38px;
+      letter-spacing: 2px;
+    }
+    header p {
+      color: #ccc;
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      border-bottom: 2px solid #f5d27a;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      color: #f5d27a;
+    }
+    .price-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .item {
+      background: #111;
+      padding: 15px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      border: 1px solid #222;
+    }
+    .item span {
+      color: #fff;
+    }
+    .vip {
+      background: #1a1200;
+      border: 1px solid #f5d27a;
+    }
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 12px;
+      border: 2px solid #f5d27a;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 20px;
+      background: #f5d27a;
+      color: #000;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Barber's Star</h1>
+  <p>Salon premium pour hommes – Rabat Ocean</p>
+</header>
+
+<section>
+  <h2>📍 Informations</h2>
+  <p>
+    Angle Avenue Abdelkarim El Khattabi & Rue Bucarest<br>
+    Rabat – Ocean<br>
+    📞 05 30 40 62 00<br>
+    📸 Instagram : @barberstarbbh
+  </p>
+</section>
+
+<section>
+  <h2>✂️ Tarification Classique</h2>
+  <div class="price-list">
+    <div class="item"><span>Coupe</span><span>50 dh</span></div>
+    <div class="item"><span>Coupe + Shampooing</span><span>60 dh</span></div>
+    <div class="item"><span>Brushing</span><span>30 dh</span></div>
+    <div class="item"><span>Brushing + Shampooing</span><span>40 dh</span></div>
+    <div class="item"><span>Barbe + Gommage</span><span>50 dh</span></div>
+    <div class="item"><span>Barbe avec fil + Gommage</span><span>70 dh</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>⭐ Pack Prestige</h2>
+  <div class="item vip">
+    <span>Celestial Star – Prestige Ritual</span>
+    <span>3000 dh</span>
+  </div>
+  <p>
+    Expérience VIP ultime (3h30) : Rituel complet, hydrafacial,
+    microneedling, massage, manucure & pédicure médicale,
+    hijama, déjeuner gourmet et accès VIP.
+  </p>
+</section>
+
+<section>
+  <h2>📸 Menu & Avis Google</h2>
+  <p>Scannez pour laisser un avis sur Google ⭐</p>
+  <img src="menu.jpg" alt="Menu Barber's Star">
+  <br>
+  <a class="btn" href="#">Laisser un avis</a>
+</section>
+
+<footer>
+  © 2026 Barber's Star – Tous droits réservés
+</footer>
+
+</body>
+</html>
